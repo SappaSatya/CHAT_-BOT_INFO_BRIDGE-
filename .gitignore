@@ -1,0 +1,38 @@
+# Environment - NEVER commit this
+.env
+
+# SQLite database
+database/*.db
+database/*.db-journal
+database/*.db-shm
+database/*.db-wal
+database/*.corrupt.*
+database/write_test.txt
+
+# FAISS index (large binary files, rebuild with ingest.py)
+data/faiss_index/
+
+# Legacy / scratch material
+archive/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local workspace files
+.vscode/
+tmp/
+*.log
+
+# Streamlit cache
+.streamlit/secrets.toml
